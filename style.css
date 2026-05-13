@@ -1,0 +1,160 @@
+:root {
+  /* Colors */
+  --primary: #0a0a0a;
+  --primary-active: #1f1f1f;
+  --ink: #0a0a0a;
+  --body: #3a3a3a;
+  --muted: #6a6a6a;
+  --hairline: #e5e5e5;
+  --canvas: #fffaf0;
+  --on-primary: #ffffff;
+  
+  --success: #22c55e;
+  --error: #ef4444;
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Rounded */
+  --rounded-md: 12px;
+  --rounded-lg: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--canvas);
+  color: var(--body);
+  line-height: 1.55;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+h1 {
+  color: var(--ink);
+  font-family: "Inter", sans-serif;
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+  margin-bottom: var(--spacing-xs);
+  text-align: center;
+}
+
+.description {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: var(--spacing-xl);
+}
+
+.validator-container {
+  width: 100%;
+  max-width: 480px;
+  padding: var(--spacing-md);
+}
+
+.card {
+  background-color: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xl);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+}
+
+.form-group {
+  margin-bottom: var(--spacing-lg);
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: var(--spacing-xs);
+}
+
+.text-input {
+  width: 100%;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 16px;
+  border-radius: var(--rounded-md);
+  padding: 12px 16px;
+  height: 44px;
+  border: 1px solid var(--hairline);
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.text-input:focus {
+  border-color: var(--ink);
+}
+
+.text-input.is-error {
+  border-color: var(--error);
+}
+
+.text-input.is-success {
+  border-color: var(--success);
+}
+
+.validation-message {
+  font-size: 13px;
+  margin-top: var(--spacing-xs);
+  min-height: 20px;
+}
+
+.validation-message.error {
+  color: var(--error);
+}
+
+.validation-message.success {
+  color: var(--success);
+}
+
+.button-primary {
+  width: 100%;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--rounded-md);
+  padding: 12px 20px;
+  height: 44px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  margin-top: var(--spacing-xl);
+}
+
+.button-primary:hover {
+  background-color: var(--primary-active);
+}
+
+.success-message {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background-color: rgba(34, 197, 94, 0.1);
+  color: var(--success);
+  border-radius: var(--rounded-md);
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+}

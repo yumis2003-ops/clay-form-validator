@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フォームバリデーター</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="validator-container">
+        <div class="card">
+            <h1>フォームバリデーター</h1>
+            <p class="description">入力内容が正しい形式か判定します。</p>
+
+            <form id="validator-form" novalidate>
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" class="text-input" placeholder="example@example.com">
+                    <div id="email-error" class="validation-message"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">パスワード</label>
+                    <input type="password" id="password" class="text-input" placeholder="8文字以上">
+                    <div id="password-error" class="validation-message"></div>
+                </div>
+
+                <button type="submit" class="button-primary">判定する</button>
+            </form>
+            
+            <div id="success-message" class="success-message" style="display: none;">
+                入力内容に問題はありません！
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
